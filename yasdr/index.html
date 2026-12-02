@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>کلینیک یاس | لاغری، لیزر و جوانسازی پوست و مو در مازندران | مشاوره رایگان</title>
+    <meta name="description" content="کلینیک یاس با بیش از ۱۰ سال تجربه، ارائه‌دهنده خدمات لاغری، لیزر موهای زائد و جوانسازی پوست و مو در مازندران. مشاوره رایگان و دستگاه‌های پیشرفته.">
+    <meta name="keywords" content="کلینیک لاغری, لیزر موهای زائد, جوانسازی پوست, جوانسازی مو, کلینیک زیبایی مازندران, کلینیک یاس">
+    <meta name="author" content="کلینیک یاس">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://yasdr.ir/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fa_IR">
+    <meta property="og:site_name" content="کلینیک یاس">
+    <meta property="og:title" content="کلینیک یاس | لاغری، لیزر و جوانسازی پوست و مو">
+    <meta property="og:description" content="کلینیک تخصصی پوست، مو و لیزر در مازندران با مشاوره رایگان و دستگاه‌های پیشرفته.">
+    <meta property="og:image" content="https://yasdr.ir/images/logo.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="کلینیک یاس">
+    <meta property="og:url" content="https://yasdr.ir/">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="کلینیک یاس | لاغری، لیزر و جوانسازی پوست و مو">
+    <meta name="twitter:description" content="کلینیک تخصصی پوست، مو و لیزر در مازندران با مشاوره رایگان.">
+    <meta name="twitter:image" content="https://yasdr.ir/images/logo.png">
+    <meta name="theme-color" content="#0E7C7B">
+    <link rel="icon" type="image/png" href="./images/logo_brand.png">
+    <link rel="stylesheet" href="./css/style_index.css?v=3">
+    <link rel="preload" href="./fonts/Vazirmatn-Black.woff2" as="font" type="font/woff2" crossorigin>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "کلینیک یاس",
+        "url": "https://yasdr.ir/",
+        "image": "https://yasdr.ir/images/logo.png",
+        "telephone": "09115800941",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "نکا",
+            "addressRegion": "مازندران",
+            "addressCountry": "IR"
+        },
+        "openingHours": "Sa-Th 09:00-19:00"
+    }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+    <script src="./js/index.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== پیام خطا ===== -->
+    <div class="alert-box" id="alertBox" dir="rtl">
+        <div class="alert-box__content">
+            <span class="alert-box__icon">⚠️</span>
+            <p class="alert-box__message">لطفاً همه اطلاعات خواسته شده را کامل کنید</p>
+        </div>
+        <div class="alert-box__progress">
+            <span class="alert-box__bar" id="alertBar"></span>
+        </div>
+    </div>
+
+    <!-- ===== پیام موفقیت ===== -->
+    <div class="success-box" id="successBox" dir="rtl">
+        <div class="success-box__content">
+            <div class="success-box__row">
+                <span style="margin-top: 5px;" class="success-box__icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="11" fill="#fff" opacity="0.2"/>
+                        <path d="M8 12l3 3 5-6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <p class="success-box__message">درخواست شما با موفقیت ثبت شد</p>
+            </div>
+            <p class="success-box__message" id="callOp">همکاران ما در اسرع وقت با شما تماس خواهند گرفت.</p>
+        </div>
+        <div class="success-box__progress">
+            <span class="success-box__bar" id="successBar"></span>
+        </div>
+    </div>
+
+    <!-- ===== هدر ===== -->
+    <header class="header" dir="rtl">
+        <div class="header__container">
+            <div id="logo_burger">
+                <h3 onclick="move_menu()" id="burger">≡</h3>
+                <a href="#" class="header__logo">
+                    <img src="./images/just_woman_f.jpg" alt="لوگوی کلینیک یاس" class="header__logo-img">
+                    <span class="header__logo-text">کلینیک یاس</span>
+                </a>
+            </div>
+                
+
+            <nav class="header__nav">
+                <a href="#" class="header__link">خانه</a>
+                <a href="#services" class="header__link">خدمات</a>
+                <a href="#devices" class="header__link">دستگاه‌ها</a>
+                <a href="#faq" class="header__link">سوالات متداول</a>
+                <a href="#booking_href" class="header__link">رزرو نوبت</a>
+                <a href="#reviews" class="header__link">نظرات</a>
+            </nav>
+
+            <a href="#booking_href" class="header__btn">تماس با ما</a>
+
+        </div>
+    </header>
+    <div onclick="move_menu()" id="out_menu"></div>
+    <div dir="rtl" id="right_menu">
+        
+        <div id="div_menu">
+            <h3 id="menu_hero">منو</h3>
+            <button id="btn_close" onclick="move_menu()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M15 9l-6 6M9 9l6 6"/>
+                </svg>
+            </button>
+            
+        </div>
+        
+        <div class="header__nav menu_nav">
+            <a href="#" onclick="move_menu()" class="menu_link">خانه</a>
+            <a href="#services" onclick="move_menu()" class="menu_link">خدمات</a>
+            <a href="#devices" onclick="move_menu()" class="menu_link">دستگاه‌ها</a>
+            <a href="#faq" onclick="move_menu()" class="menu_link">سوالات متداول</a>
+            <a href="#booking_href" onclick="move_menu()" class="menu_link">رزرو نوبت</a>
+            <a href="#reviews" onclick="move_menu()" class="menu_link">نظرات</a>
+        </div>
+        
+    </div>
+    <!-- ===== بنر اصلی ===== -->
+    <section class="hero fade-up" dir="rtl">
+        <div class="hero__container">
+            <div class="hero__content">
+                <span class="badge">
+                    <span class="badge__dot"></span>
+                    کلینیک تخصصی پوست، مو و لیزر
+                </span>
+                
+
+                <h1 class="hero-title">
+                    زیبایـی <span class="hero-title__accent">طبیعی</span>،
+                    با پشتوانه علم و تجربه
+                </h1>
+
+                <p class="hero-desc">
+                    کلینیک یاس؛ مرجع تخصصی زیبایی و سلامت پوست، مو و اندام، با تکیه بر دانش پزشکی روز دنیا، تجهیزات پیشرفته و کادری متخصص.
+                </p>
+
+                <div class="hero-actions">
+                    <button class="hero-btn hero-btn--primary" id="servicesBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M8 7V3m8 4V3M3 11h18M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                        </svg>
+                        مشاهده خدمات
+                    </button>
+                    <button class="hero-btn hero-btn--secondary" id="aboutBtn">
+                        درباره کلینیک
+                    </button>
+                </div>
+
+                <div class="hero-trust">
+                    <div class="hero-trust__item">
+                        <span class="hero-trust__icon">✓</span>
+                        مشاوره تخصصی رایگان
+                    </div>
+                    <div class="hero-trust__item">
+                        <span class="hero-trust__icon">✓</span>
+                        دستگاه‌های استاندارد روز دنیا
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <div class="hero-media__img-wrapper">
+                    <img src="./images/logo.png" alt="لوگو کلینیک یاس" class="hero-media__img">
+                </div>
+
+                <div class="float-card float-card--exp">
+                    <span class="float-card__icon">✨</span>
+                    <div>
+                        <span class="float-card__num">+۱۰</span>
+                        <span class="float-card__label">سال تجربه</span>
+                    </div>
+                </div>
+
+                <div class="float-card float-card--satisfaction">
+                    <span class="float-card__icon">❤️</span>
+                    <div>
+                        <span class="float-card__num">٪۹۸</span>
+                        <span class="float-card__label">رضایت مراجعین</span>
+                    </div>
+                </div>
+
+                <div class="hero-decor hero-decor--circle"></div>
+                <div class="hero-decor hero-decor--ring"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== بخش ویدیو معرفی ===== -->
+    <section class="showcase fade-up" dir="rtl">
+        <div class="showcase__container">
+            <div class="showcase__header">
+                <span class="showcase__badge">آشنایی با کلینیک</span>
+                <h2 class="showcase__title" id="aboutClinic">نگاهی به محیط و خدمات ما</h2>
+                <p class="showcase__desc">
+                    در این ویدیو کوتاه، با فضای کلینیک، تیم پزشکی و تجهیزات پیشرفته‌ی ما آشنا شوید.
+                </p>
+            </div>
+
+            <div dir="ltr" class="showcase__content">
+                <div class="showcase__video-side">
+                    <div class="video-frame">
+                        <video playsinline  class="video-frame__video" id="clinicVideo">
+                            <source src="./video/view_clinic.mp4" type="video/mp4">
+                        </video>
+
+                        <button class="video-frame__play" id="playBtn" aria-label="پخش ویدیو">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </button>
+
+                        <div class="video-frame__badge video-frame__badge--exp">✨ +۱۰ سال تجربه</div>
+                        <div class="video-frame__badge video-frame__badge--tech">🔬 تجهیزات پیشرفته</div>
+                    </div>
+
+                    <div class="showcase__ring"></div>
+                </div>
+
+
+                <div dir="rtl" class="showcase__text">
+
+                    <ul class="showcase__features">
+                        <li>
+                            <span class="showcase__feature-num">۰۱</span>
+                            <div>
+                                <strong>محیطی آرام و بهداشتی</strong>
+                                <span>با استانداردهای روز دنیا</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="showcase__feature-num">۰۲</span>
+                            <div>
+                                <strong>تیم پزشکی مجرب</strong>
+                                <span>تحت نظر متخصص پوست و مو</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="showcase__feature-num">۰۳</span>
+                            <div>
+                                <strong>تجهیزات پیشرفته</strong>
+                                <span>جدیدترین دستگاه‌های لیزر</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="showcase__feature-num">۰۴</span>
+                            <div>
+                                <strong>رضایت مراجعین</strong>
+                                <span>با بیش از ۴۲۰۰ مراجعه موفق</span>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <h2 class="showcase__quote">«مشاوره کاملاً رایگان؛&nbsp; فقط کافیه تماس بگیری.»</h2>
+
+
+                    <div style="display: flex;align-items: center;justify-content: space-between;">
+                        <div class="rating">
+                            <div class="rating__avatars">
+                                <img src="./images/opinion_logo/person4.jfif" alt="لوگو نظرات">
+                                <img src="./images/opinion_logo/person3.jfif" alt="لوگو نظرات">
+                                <img src="./images/opinion_logo/person2.jfif" alt="لوگو نظرات">
+                                <a href="#review_stats" class="rating__more">+</a>
+                            </div>
+                            <div class="rating__info">
+                                <span class="rating__stars">★★★★★</span>
+                                <span class="rating__text">۴.۹ از ۵ رضایت</span>
+                            </div>
+                        </div>
+                        <div class="call-btn-wrapper">
+                            <a href="#booking_href" class="call-btn">
+                                <div class="call-btn__shine"></div>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.36 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                                </svg>
+                                تماس با ما
+                            </a>
+                        </div>
+                    </div>
+                    <div class="call-btn-wrapper btn_call">
+                        <a href="#booking_href" class="call-btn">
+                            <div class="call-btn__shine"></div>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.36 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                            تماس با ما
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="stats-bar" dir="rtl">
+            <div class="stats-bar__item">
+                <span class="stats-bar__icon">🧚</span>
+                <div class="stats-bar__info">
+                    <span class="stats-bar__label">مراجعه‌کننده</span>
+                    <span class="stats-bar__value stats-bar__value--gold">۴۲۰۰+</span>
+                </div>
+            </div>
+
+            <span class="stats-bar__separator"></span>
+
+            <div class="stats-bar__item">
+                <span class="stats-bar__icon">📆</span>
+                <div class="stats-bar__info">
+                    <span class="stats-bar__label">در سال</span>
+                    <span class="stats-bar__value">۱۴۰۲</span>
+                </div>
+            </div>
+
+            <span class="stats-bar__separator"></span>
+
+            <div class="stats-bar__item">
+                <span class="stats-bar__icon">🕍</span>
+                <div class="stats-bar__info">
+                    <span class="stats-bar__label">محیط کلینیک</span>
+                    <span class="stats-bar__value">همینجا</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ===== رزومه دکتر ===== -->
+    <section class="doctor fade-up" dir="rtl">
+        <div class="doctor__container">
+
+            <div class="doctor__header">
+                <span class="showcase__badge">درباره پزشک</span>
+                <h2 class="doctor__section-title">پشتوانه علمی و تجربه ما</h2>
+                <p class="doctor__section-desc">
+                    کلینیک یاس با تکیه بر تخصص پزشکی و جدیدترین متدهای روز، در کنار شماست.
+                </p>
+            </div>
+
+            <div class="doctor__card">
+
+                <!-- بخش چپ: معرفی -->
+                <div class="doctor__profile">
+                    <div class="doctor__avatar">
+                        <span>د.م</span>
+                        <div class="doctor__avatar-ring"></div>
+                    </div>
+
+                    <h3 class="doctor__name">دکتر محمد کابلی</h3>
+                    <span class="doctor__specialty">متخصص پوست، مو و زیبایی</span>
+
+                    <div class="doctor__divider"></div>
+
+                    <div class="doctor__stats">
+                        <div class="doctor__stat">
+                            <span class="doctor__stat-num">+۱۰</span>
+                            <span class="doctor__stat-label">سال تجربه</span>
+                        </div>
+                        <div class="doctor__stat-divider"></div>
+                        <div class="doctor__stat">
+                            <span class="doctor__stat-num">+۴۲۰۰</span>
+                            <span class="doctor__stat-label">مراجع راضی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بخش راست: مدارک -->
+                <div class="doctor__credentials">
+                    <h4 class="doctor__credentials-title">مدارک و افتخارات</h4>
+
+                    <ul class="doctor__list">
+                        <li>
+                            <span class="doctor__icon">🎓</span>
+                            <div>
+                                <strong>دانش‌آموخته دانشگاه علوم پزشکی تهران</strong>
+                                <span>دوره تخصصی پوست، مو و زیبایی</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="doctor__icon">🏆</span>
+                            <div>
+                                <strong>بیش از ۱۰ سال سابقه درخشان</strong>
+                                <span>در حوزه زیبایی و جوانسازی</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="doctor__icon">📜</span>
+                            <div>
+                                <strong>گواهی‌نامه‌های بین‌المللی</strong>
+                                <span>لیزر، جوانسازی و تزریقات</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="doctor__icon">❤️</span>
+                            <div>
+                                <strong>بیش از ۴۲۰۰ مراجعه‌کننده راضی</strong>
+                                <span>با رضایت بالای ۹۸٪</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ===== بخش خدمات ===== -->
+    <section class="services fade-up" id="services">
+        <div class="services__intro" id="clinicServices">
+            <span class="showcase__badge">خدمات کلینیک</span>
+            <h2 class="services__title">دپارتمان‌های تخصصی کلینیک</h2>
+            <p class="services__desc">هر آنچه برای زیبایی و سلامت نیاز دارید، در یک مکان</p>
+        </div>
+
+        <div class="services__grid">
+            <!-- کارت لاغری -->
+            <div class="service-card">
+
+                <div class="service-card__img-wrapper">
+                    <img src="./images/services_icon/scale.png?v=2" class="service-card__img">
+                </div>
+                <h3 class="service-card__name">دپارتمان لاغری</h3>
+                <p class="service-card__text">
+                    کاهش وزن اصولی با جدیدترین متدهای روز دنیا، زیر نظر پزشک متخصص و بدون عوارض.
+                </p>
+                <a href="./slimming.html" class="service-card__btn">بیشتر بدانید</a>
+            </div>
+
+            <!-- کارت پوست -->
+            <div class="service-card">
+
+                <div class="service-card__img-wrapper">
+                    <img src="./images/services_icon/cream.png?v=2" class="service-card__img">
+                </div>
+                <h3 class="service-card__name">دپارتمان پوست</h3>
+                <p class="service-card__text">
+                    جوانسازی، شفاف‌سازی و درمان مشکلات پوستی با دستگاه‌های پیشرفته و استاندارد.
+                </p>
+                <a href="./skin.html" class="service-card__btn">بیشتر بدانید</a>
+            </div>
+
+            <!-- کارت مو -->
+            <div class="service-card">
+
+                <div class="service-card__img-wrapper">
+                    <img src="./images/services_icon/hair.png?v=2" class="service-card__img">
+                </div>
+                <h3 class="service-card__name">دپارتمان مو</h3>
+                <p class="service-card__text">
+                    تقویت، رویش مجدد و درمان تخصصی انواع مشکلات مو با روش‌های نوین پزشکی.
+                </p>
+                <a href="./hair.html" class="service-card__btn">بیشتر بدانید</a>
+            </div>
+
+            <!-- کارت لیزر -->
+            <div class="service-card">
+
+                <div class="service-card__img-wrapper">
+                    <img src="./images/services_icon/removal_hair.png?v=2" class="service-card__img">
+                </div>
+                <h3 class="service-card__name">لیزر موهای زائد</h3>
+                <p class="service-card__text">
+                    حذف دائمی موهای زائد با بهترین و پیشرفته‌ترین دستگاه‌های لیزر، سریع و بدون درد.
+                </p>
+                <a href="./laser.html" class="service-card__btn">بیشتر بدانید</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== بخش تجهیزات ===== -->
+    <section class="equipment fade-up" id="devices" dir="rtl">
+        <div class="equipment__header">
+            <span class="equipment__badge">تجهیزات کلینیک</span>
+            <h2 class="equipment__title">دستگاه‌های پیشرفته ما</h2>
+            <p class="equipment__desc">جدیدترین تجهیزات روز دنیا برای ارائه بهترین خدمات</p>
+        </div>
+
+        <div class="equipment__grid">
+            <!-- دستگاه ۱ -->
+            <div class="equipment__card">
+                <img src="./images/devices/galaxy.webp?v=2" alt="دستگاه لیزر Galaxy Germany">
+                <h3 class="equipment__name">Galaxy Germany</h3>
+                <span class="equipment__type">نوع: لیزر موهای زائد</span>
+                <p class="equipment__text">حذف دائمی موهای زائد با تکنولوژی پیشرفته آلمان، بدون درد و مناسب انواع پوست.</p>
+            </div>
+
+            <!-- دستگاه ۲ -->
+            <div class="equipment__card">
+                <img src="./images/devices/criu.webp?v=2" alt="دستگاه لاغری Cool Sculpting">
+                <h3 class="equipment__name">کرایو لیپولیز</h3>
+                <span class="equipment__type">نوع: لاغری و فرم‌دهی</span>
+                <p class="equipment__text">از بین بردن چربی‌های موضعی با روش انجماد چربی، بدون جراحی و دوره نقاهت.</p>
+            </div>
+
+            <!-- دستگاه ۳ -->
+            <div class="equipment__card">
+                <img src="./images/devices/Q-switch.webp?v=2" alt="دستگاه جوانسازی و کربن تراپی Q-Switch">
+                <h3 class="equipment__name">Q-Switch</h3>
+                <span class="equipment__type">نوع: جوانسازی پوست و کربن تراپی</span>
+                <p class="equipment__text">پاکسازی عمیق پوست، کاهش لک و جوانسازی با فناوری لیزر Q-Switch.</p>
+            </div>
+
+            <!-- دستگاه ۴ -->
+            <div class="equipment__card">
+                <img src="./images/devices/hifu.webp?v=2" alt="دستگاه جوانسازی حرفه‌ای صورت هایفو">
+                <h3 class="equipment__name">هایفو</h3>
+                <span class="equipment__type">نوع: جوانسازی حرفه‌ای صورت</span>
+                <p class="equipment__text">لیفت و سفت‌سازی پوست صورت بدون جراحی با امواج متمرکز اولتراسوند.</p>
+            </div>
+
+            <!-- دستگاه ۵ -->
+            <div class="equipment__card">
+                <img src="./images/devices/G5.webp?v=2" alt="دستگاه لاغری G5">
+                <h3 class="equipment__name">G5</h3>
+                <span class="equipment__type">نوع: لاغری موضعی</span>
+                <p class="equipment__text">لاغری موضعی و فرم‌دهی سریع با تکنولوژی G5، بدون درد و بدون جراحی.</p>
+            </div>
+
+            <div class="equipment__card">
+                <img src="./images/devices/micromist.webp?v=2" alt="دستگاه جوانسازی مو مایکرومیست">
+                <h3 class="equipment__name">مایکرومیست</h3>
+                <span class="equipment__type">نوع: جوانسازی مو و ازوزن تراپی</span>
+                <p class="equipment__text">جوانسازی مو با اوزون‌تراپی و تحریک فولیکول‌ها بدون درد و بدون دوره نقاهت.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== سوالات متداول ===== -->
+    <section class="faq fade-up" id="faq" dir="rtl">
+        <div class="equipment__header">
+            <span class="equipment__badge">سوالات متداول</span>
+            <h2 class="equipment__title">پاسخ به سوالات شما</h2>
+            <p class="equipment__desc">اگر سوال دیگری دارید، با ما تماس بگیرید</p>
+        </div>
+
+        <div class="faq__list">
+            <!-- سوال ۱ -->
+            <div class="faq__item">
+                <button class="faq__question">
+                    آیا مشاوره رایگان است؟
+                    <span class="faq__icon">+</span>
+                </button>
+                <div class="faq__answer">
+                    <p>بله، مشاوره اولیه کاملاً رایگان است و هیچ تعهدی برای شما ایجاد نمی‌کند.</p>
+                </div>
+            </div>
+
+            <!-- سوال ۲ -->
+            <div class="faq__item">
+                <button class="faq__question">
+                    چقدر طول می‌کشد تا نتیجه بگیرم؟
+                    <span class="faq__icon">+</span>
+                </button>
+                <div class="faq__answer">
+                    <p>بستگی به نوع خدمت دارد، اما معمولاً بعد از ۳ تا ۵ جلسه نتیجه قابل مشاهده است.</p>
+                </div>
+            </div>
+
+            <!-- سوال ۳ -->
+            <div class="faq__item">
+                <button class="faq__question">
+                    آیا خدمات درد دارد؟
+                    <span class="faq__icon">+</span>
+                </button>
+                <div class="faq__answer">
+                    <p>با استفاده از دستگاه‌های جدید و مواد بی‌حسی، درد به حداقل می‌رسد و اکثر مراجعین هیچ دردی احساس نمی‌کنند.</p>
+                </div>
+            </div>
+
+            <!-- سوال ۴ -->
+            <div class="faq__item">
+                <button class="faq__question">
+                    آیا خدمات عوارض دارد؟
+                    <span class="faq__icon">+</span>
+                </button>
+                <div class="faq__answer">
+                    <p>خیر، تمام خدمات زیر نظر پزشک متخصص و با دستگاه‌های استاندارد انجام می‌شود و عوارض جانبی خاصی ندارد.</p>
+                </div>
+            </div>
+
+            <!-- سوال ۵ -->
+            <div class="faq__item">
+                <button class="faq__question">
+                    ساعت کاری کلینیک چگونه است؟
+                    <span class="faq__icon">+</span>
+                </button>
+                <div class="faq__answer">
+                    <p>شنبه تا پنجشنبه، از ساعت ۸ صبح تا ۴ بعد از ظهر.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== بخش رزرو نوبت و تماس ===== -->
+    <section class="booking fade-up" id="booking">
+        <div class="equipment__header">
+            <span class="equipment__badge">رزرو نوبت یا تماس</span>
+            <h2 id="booking_href" class="equipment__title">مشاوره <span class="booking__free">رایگان</span>، به همراه رزرو نوبت</h2>
+            <p dir="rtl" class="equipment__desc">برای دریافت مشاوره رایگان یا رزرو نوبت، کافی است فرم زیر را تکمیل کنید یا با ما تماس بگیرید.</p>
+        </div>
+
+        <div class="contact-booking" dir="rtl">
+            <!-- پنل تماس -->
+            <div class="panel contact-panel" id="contactPanel">
+                <div class="panel-content">
+                    <div class="contact-card">
+                        <span class="contact-card__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.36 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                        </span>
+                        <h2>تماس با ما</h2>
+                        <a class="contact-card__phone" onclick="copyPhoneNumber(event)">
+                            ۰۹۱۱ ۵۸۰ ۰۹۴۱
+                        </a>
+                        <div class="contact-card__info">
+                            <span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 6v6l4 2"/>
+                                </svg>
+                            </span>
+                           <p>شنبه تا پنجشنبه، ۹ صبح تا ساعت ۱۹</p>
+                        </div>
+                        <div class="contact-card__info">
+                            <span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/>
+                                    <circle cx="12" cy="10" r="2.5"/>
+                                </svg>
+                            </span>
+                            <p>نکا. خیابان انقلاب. کوچه شورلت. ساختمان سلامت. طبقه سوم.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- پنل رزرو -->
+            <div class="panel booking-panel" id="bookingPanel">
+                <form class="booking-form" id="bookingForm">
+                    <h2>رزرو نوبت</h2>
+
+                    <input type="text" id="fullName" placeholder="نام و نام خانوادگی" required>
+
+                    <input type="tel" id="phoneNumber" maxlength="11" inputmode="numeric" pattern="[0-9]{11}" placeholder="شماره تماس" required>
+
+                    <select id="serviceSelect" required>
+                        <option value="">انتخاب خدمت</option>
+                        <option>لاغری</option>
+                        <option>جوانسازی پوست</option>
+                        <option>جوانسازی مو</option>
+                        <option>لیزر موهای زائد</option>
+                    </select>
+
+                    <input type="text" id="visitDate" placeholder="لطفا ملاحظات تاریخ مراجعه خود را اضافه کنید." required>
+
+                    <button type="submit" id="submitBtn">ارسال درخواست</button>
+                </form>
+            </div>
+
+            <!-- لایه پوشاننده -->
+            <div class="overlay" id="overlay">
+                <h2 class="overlay__title" id="overlayTitle">رزرو نوبت</h2>
+                <p class="overlay__desc" id="overlayDesc">برای مشاوره رایگان روی دکمه زیر کلیک کنید</p>
+                <button class="overlay__btn" id="overlayBtn">مشاوره رایگان</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== بخش نظرات ===== -->
+    <section class="reviews-section fade-up" id="reviews">
+        <div class="equipment__header">
+            <span class="equipment__badge">نظرات مراجعین</span>
+            <h2 class="equipment__title">در اینجا می‌توانید با دیدن نظرات مراجعین ما</h2>
+            <h2 dir="rtl" style="margin-top: -20px;" class="equipment__title">بهترین تصمیم را بگیرید.</h2>
+            <p dir="rtl" class="equipment__desc">ما را با به اشتراک گذاشتن نظرات خود خوشحال کنید.</p>
+        </div>
+
+        <div class="reviews" dir="rtl">
+            <!-- نظر ۱ -->
+            <div class="review-row">
+                <div class="review-row__user">
+                    <img alt="لوگو نظرات" src="./images/opinion_logo/person2.jfif" class="review-row__avatar">
+                    <div>
+                        <h3 class="review-row__name">مریم احمدی</h3>
+                        <span class="review-row__service">خدمت: لیزر موهای زائد</span>
+                    </div>
+                </div>
+                <div class="review-row__body">
+                    <p class="review-row__text">تجربه من در این کلینیک فوق‌العاده بود. کادر حرفه‌ای و محیط بسیار آرام و تمیز.</p>
+                    <div class="review-row__stars">★★★★★</div>
+                </div>
+            </div>
+
+            <!-- نظر ۲ -->
+            <div class="review-row">
+                <div class="review-row__user">
+                    <img alt="لوگو نظرات" src="./images/opinion_logo/person1.jfif" class="review-row__avatar">
+                    <div>
+                        <h3 class="review-row__name">سارا موسوی</h3>
+                        <span class="review-row__service">خدمت: جوانسازی پوست</span>
+                    </div>
+                </div>
+                <div class="review-row__body">
+                    <p class="review-row__text">مشاوره خیلی دقیق و صبورانه بود. بعد از چند جلسه نتیجه عالی گرفتم.</p>
+                    <div class="review-row__stars">★★★★☆</div>
+                </div>
+            </div>
+
+            <!-- نظر ۳ -->
+            <div class="review-row">
+                <div class="review-row__user">
+                    <img alt="لوگو نظرات" src="./images/opinion_logo/person3.jfif" class="review-row__avatar">
+                    <div>
+                        <h3 class="review-row__name">نگار رضایی</h3>
+                        <span class="review-row__service">خدمت: لاغری</span>
+                    </div>
+                </div>
+                <div class="review-row__body">
+                    <p class="review-row__text">برنامه لاغری که دادن کاملاً اصولی بود و بدون عوارض به وزن دلخواهم رسیدم.</p>
+                    <div class="review-row__stars">★★★★★</div>
+                </div>
+            </div>
+
+            <!-- آمار نظرات -->
+            <div class="reviews-stats" id="reviewsStats">
+                <p class="reviews-stats__label">آمار نظرات</p>
+                <div class="reviews-stats__row">
+                    <h2 id="review_stats" class="reviews-stats__mark">5 / <span class="reviews-stats__value">4.9</span></h2>
+                    <div class="reviews-stats__line">
+                        <div class="reviews-stats__fill" id="reviewsFill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- فرم افزودن نظر -->
+            <div class="add-review" id="addReview">
+                <h3 class="add-review__title">نظر خود را ثبت کنید</h3>
+
+                <form class="add-review__form" id="reviewForm">
+                    <input type="text" id="reviewName" placeholder="نام شما" required>
+
+                    <select id="reviewService" required>
+                        <option value="">انتخاب خدمت</option>
+                        <option>لاغری</option>
+                        <option>جوانسازی پوست</option>
+                        <option>جوانسازی مو</option>
+                        <option>لیزر موهای زائد</option>
+                    </select>
+
+                    <div class="star-rating" id="starRating">
+                        <span data-value="1">★</span>
+                        <span data-value="2">★</span>
+                        <span data-value="3">★</span>
+                        <span data-value="4">★</span>
+                        <span data-value="5">★</span>
+                    </div>
+                    <input type="hidden" id="reviewRating" value="0">
+
+                    <textarea id="reviewText" placeholder="متن نظر شما..." rows="4" required></textarea>
+
+                    <button type="button" id="submitReview">ثبت نظر</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== فوتر ===== --><!-- ===== فوتر ===== -->
+    <footer class="footer" dir="rtl">
+        <div class="footer__container">
+            <!-- درباره -->
+            <div class="footer__col">
+                <div class="footer__logo">
+                    <img src="./images/logo.png" class="footer__logo-img">
+                    <span class="footer__logo-text">کلینیک یاس</span>
+                </div>
+                <p class="footer__about">
+                    کلینیک تخصصی پوست، مو و لیزر با بهره‌گیری از جدیدترین متدهای روز دنیا و کادری مجرب، در کنار شماست.
+                </p>
+                <div class="footer__social">
+                    <div class="social_div">
+                        <a href="#" class="footer__social-link" id="instagramBtn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 01-1.38-.9 3.72 3.72 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.9 5.9 0 00.63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13.67.66 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 002.13-1.38 5.9 5.9 0 001.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 00-1.38-2.13A5.9 5.9 0 0019.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1012 18.16 6.16 6.16 0 0012 5.84zm0 10.15A3.99 3.99 0 1112 8.01a3.99 3.99 0 010 7.98zm6.4-11.85a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z"/>
+                            </svg>
+                        </a>
+                        <p class="social-text">clinic-beauty-yass</p>
+                    </div>
+                    
+                    <div dir="rtl" class="copy">کپی کنید!</div>
+                </div>
+            </div>
+
+            <!-- دسترسی سریع -->
+            <div class="footer__col links quick_action">
+                <h3 class="footer__title">دسترسی سریع</h3>
+                <ul class="footer__links">
+                    <li><a href="#services">خدمات</a></li>
+                    <li><a href="#faq">سوالات متداول</a></li>
+                    <li><a href="#booking_href">رزرو نوبت</a></li>
+                </ul>
+            </div>
+
+            <!-- شرکت -->
+            <div class="footer__col links">
+                <h3 class="footer__title">شرکت</h3>
+                <ul class="footer__links">
+                    <li><a href="#aboutClinic">درباره ما</a></li>
+                    <li><a href="#booking_href">تماس با ما</a></li>
+                    <li><a href="#services">وبلاگ</a></li>
+                </ul>
+            </div>
+
+            <!-- راه‌های ارتباطی -->
+            <div class="footer__col comunicate links">
+                <h3 class="footer__title">راه‌های ارتباطی</h3>
+                <ul class="footer__contact">
+                    <li>
+                        <span class="footer__contact-label">تلفن: </span>
+                        <a onclick="copyPhoneNumber(event)" dir="ltr" href="tel:09115800941">۰۹۱۱ ۵۸۰ ۰۹۴۱</a>
+                    </li>
+                    <li>
+                        <span class="footer__contact-label">ساعت کاری: </span>
+                        شنبه تا پنجشنبه، ۹ صبح تا ساعت ۱۹
+                    </li>
+                    <li>
+                        <span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/>
+                                <circle cx="12" cy="10" r="2.5"/>
+                            </svg>
+                        </span>
+                        نکا. خیابان انقلاب. کوچه شورلت. ساختمان سلامت. طبقه سوم.
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ===== دکمه ارتباط با طراح (وسط‌چین با گرید) ===== -->
+        <div style="display:grid; place-items:center; margin:24px 0;">
+            <a href="https://mhdspaces.github.io" target="_blank" style="display:inline-flex; align-items:center; gap:8px; padding:10px 22px; background:#0c6e6d; color:#fff; text-decoration:none; border-radius:50px; font-size:15px; font-weight:600; box-shadow:0 4px 12px rgba(12,110,109,0.35); transition:all 0.3s ease; font-family:inherit;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(12,110,109,0.55)'; this.style.background='#0a5a59';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 12px rgba(12,110,109,0.35)'; this.style.background='#0c6e6d';">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>ارتباط با طراح</span>
+            </a>
+        </div>
+
+        <div class="footer__bottom">
+            <p>© ۱۴۰۵ کلینیک یاس. تمامی حقوق محفوظ است.</p>
+        </div>
+    </footer>
+</body>
+</html>
